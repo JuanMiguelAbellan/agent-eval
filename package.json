@@ -1,0 +1,22 @@
+{
+  "name": "agent-eval",
+  "version": "0.1.0",
+  "description": "Measure a tool-using agent instead of guessing: tool-selection accuracy, argument correctness, and whether it refuses what it should refuse — with Ollama, no API keys.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "run-eval": "tsx src/cli.ts run",
+    "report": "tsx src/cli.ts report"
+  },
+  "dependencies": {
+    "react-agent-loop": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
